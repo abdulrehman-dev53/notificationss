@@ -1,4 +1,3 @@
-echo ServiceAccountKey.json >> .gitignore
 node_modules/
 .env
-.DS_Store
+ServiceAccountKey.json
